@@ -1,12 +1,30 @@
 {
-  "name": "进步主义OD党",
+  "name": "药物百科Mediwiki",
   "username": "@yaowubaike",
-  "bio": "前身：药物百科 我党核心纲领为进步OD主义\n前wiki主：沐雨 玄鸮 凌雪 \n现党领袖：沐雨\n同时收集各类强制机构（如戒网瘾学校等）信息\n欢迎私信我 同时接受老活 免费药物咨询",
+  "bio": "前药物百科 前wiki主 沐雨@drug_artist3（已逝世）\n前wiki主 凌雪@yng014522566684（已逝世）\nwiki主 玄鸮@Manglesuki\n欢迎私信我 同时接受老活 免费药物咨询",
   "location": "每个oder的心里",
   "link": "http://yaowubaike.ca",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
   "pinned": "2074700150166167980",
-  "bio_entities": {},
-  "_avatar_source": "https://pbs.twimg.com/profile_images/2104594646190235648/rr0O1dML_normal.jpg"
+  "bio_entities": {
+    "mentions": [
+      {
+        "end": 28,
+        "start": 15,
+        "username": "drug_artist3"
+      },
+      {
+        "end": 59,
+        "start": 43,
+        "username": "yng014522566684"
+      },
+      {
+        "end": 84,
+        "start": 73,
+        "username": "Manglesuki"
+      }
+    ]
+  },
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2129144091892162561/2bw2GXLk_normal.jpg"
 }
