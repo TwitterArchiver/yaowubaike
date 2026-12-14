@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962425480612851712",
+    "conversation_id": "2110255849180742135",
+    "created_at": "2026-10-14T06:26:15.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T07:26:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110255849180742135"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BAKA__0902/sta…",
+          "end": 89,
+          "expanded_url": "https://twitter.com/BAKA__0902/status/2110027318282568003",
+          "start": 66,
+          "url": "https://t.co/KBbiyAJr4R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110255849180742135",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110027318282568003",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大家都是自愿的\n看过门徒吗？\n明明是自己想要买药爽\n怪在别人身上\n卖刀的人卖给了一个人刀，这个人拿刀去杀死了一个人，卖刀的人有错吗 https://t.co/KBbiyAJr4R"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962425480612851712",
+        "conversation_id": "2110255849180742135",
+        "created_at": "2026-10-14T06:26:15.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:26:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110255849180742135"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BAKA__0902/sta…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/BAKA__0902/status/2110027318282568003",
+              "start": 66,
+              "url": "https://t.co/KBbiyAJr4R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110255849180742135",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110027318282568003",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大家都是自愿的\n看过门徒吗？\n明明是自己想要买药爽\n怪在别人身上\n卖刀的人卖给了一个人刀，这个人拿刀去杀死了一个人，卖刀的人有错吗 https://t.co/KBbiyAJr4R"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1736764672999878656",
+        "conversation_id": "2110027318282568003",
+        "created_at": "2026-10-13T15:18:09.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:18:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110027318282568003"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110027318282568003",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1430,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "\"药商们从来没有强迫任何人买药洗脑oder们\""
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-01T08:02:36.000Z",
+        "description": "前身：药物百科 我党核心纲领为进步OD主义\n前wiki主：沐雨 玄鸮 凌雪 \n现党领袖：沐雨\n同时收集各类强制机构（如戒网瘾学校等）信息\n欢迎私信我 同时接受老活 免费药物咨询",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/05EG4Mk4hl"
+              }
+            ]
+          }
+        },
+        "id": "1962425480612851712",
+        "is_identity_verified": false,
+        "location": "每个oder的心里",
+        "most_recent_tweet_id": "2110255849180742135",
+        "name": "进步主义OD党",
+        "pinned_tweet_id": "2100444023710441918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962425480612851712/1791048135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104594646190235648/rr0O1dML_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5920,
+          "following_count": 79,
+          "like_count": 1016,
+          "listed_count": 9,
+          "media_count": 96,
+          "tweet_count": 698
+        },
+        "url": "https://t.co/05EG4Mk4hl",
+        "username": "yaowubaike",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-18T15:05:45.000Z",
+        "description": "好想吃麦当劳",
+        "id": "1736764672999878656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110163822946513194",
+        "name": "你说我该通往何方",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1736764672999878656/1773436124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107811947177799680/4hWqVun9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 629,
+          "following_count": 1175,
+          "like_count": 9328,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 1759
+        },
+        "url": "",
+        "username": "BAKA__0902",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

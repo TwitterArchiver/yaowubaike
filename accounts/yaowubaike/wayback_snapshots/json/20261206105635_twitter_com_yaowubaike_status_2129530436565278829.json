@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962425480612851712",
+    "conversation_id": "2129435065247785378",
+    "created_at": "2026-12-06T10:56:35.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T11:56:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129530436565278829"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2069029934748794880",
+          "start": 0,
+          "username": "amagotsukasa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129530436565278829",
+    "in_reply_to_user_id": "2069029934748794880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129476014577430964",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@amagotsukasa 人如其名"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962425480612851712",
+        "conversation_id": "2129435065247785378",
+        "created_at": "2026-12-06T10:56:35.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129530436565278829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2069029934748794880",
+              "start": 0,
+              "username": "amagotsukasa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129530436565278829",
+        "in_reply_to_user_id": "2069029934748794880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129476014577430964",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amagotsukasa 人如其名"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069029934748794880",
+        "conversation_id": "2129435065247785378",
+        "created_at": "2026-12-06T07:20:20.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:20:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129476014577430964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1962425480612851712",
+              "start": 0,
+              "username": "yaowubaike"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129476014577430964",
+        "in_reply_to_user_id": "1962425480612851712",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 345,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129435065247785378",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yaowubaike 又磕嗨了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-01T08:02:36.000Z",
+        "description": "前药物百科 前wiki主 沐雨@drug_artist3（已逝世）\n前wiki主 凌雪@yng014522566684（已逝世）\nwiki主 玄鸮@Manglesuki\n欢迎私信我 同时接受老活 免费药物咨询",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 15,
+                "username": "drug_artist3"
+              },
+              {
+                "end": 59,
+                "start": 43,
+                "username": "yng014522566684"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "Manglesuki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/05EG4MjwrN"
+              }
+            ]
+          }
+        },
+        "id": "1962425480612851712",
+        "is_identity_verified": false,
+        "location": "每个oder的心里",
+        "most_recent_tweet_id": "2129530436565278829",
+        "name": "药物百科Mediwiki",
+        "pinned_tweet_id": "2100444023710441918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962425480612851712/1796452564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129144091892162561/2bw2GXLk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5996,
+          "following_count": 59,
+          "like_count": 1003,
+          "listed_count": 9,
+          "media_count": 92,
+          "tweet_count": 698
+        },
+        "url": "https://t.co/05EG4MjwrN",
+        "username": "yaowubaike",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T12:10:21.000Z",
+        "description": "喵喵喵\n\n我爱你",
+        "id": "2069029934748794880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129487251306668090",
+        "name": "我智商有问题喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069029934748794880/1795552592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122777419866345472/rIGPp3Bu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 40,
+          "like_count": 3277,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 216
+        },
+        "url": "",
+        "username": "amagotsukasa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

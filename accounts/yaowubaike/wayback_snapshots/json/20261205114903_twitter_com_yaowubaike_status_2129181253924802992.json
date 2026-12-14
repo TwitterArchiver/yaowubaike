@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962425480612851712",
+    "conversation_id": "2129177239178907908",
+    "created_at": "2026-12-05T11:49:03.000Z",
+    "display_text_range": [
+      30,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T12:49:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129181253924802992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1971234326785425417",
+          "start": 0,
+          "username": "manbuzaisenlin"
+        },
+        {
+          "end": 29,
+          "id": "1124790071314587648",
+          "start": 16,
+          "username": "LanwujiDrink"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129181253924802992",
+    "in_reply_to_user_id": "1971234326785425417",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129180185203470800",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@manbuzaisenlin @LanwujiDrink 不是假死呜呜呜我真的死掉啦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962425480612851712",
+        "conversation_id": "2129177239178907908",
+        "created_at": "2026-12-05T11:49:03.000Z",
+        "display_text_range": [
+          30,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:49:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129181253924802992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1971234326785425417",
+              "start": 0,
+              "username": "manbuzaisenlin"
+            },
+            {
+              "end": 29,
+              "id": "1124790071314587648",
+              "start": 16,
+              "username": "LanwujiDrink"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129181253924802992",
+        "in_reply_to_user_id": "1971234326785425417",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129180185203470800",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@manbuzaisenlin @LanwujiDrink 不是假死呜呜呜我真的死掉啦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971234326785425417",
+        "conversation_id": "2129177239178907908",
+        "created_at": "2026-12-05T11:44:49.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:44:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129180185203470800"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1124790071314587648",
+              "start": 0,
+              "username": "LanwujiDrink"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129180185203470800",
+        "in_reply_to_user_id": "1124790071314587648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129180086066889095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LanwujiDrink ？？？？？？我草"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-01T08:02:36.000Z",
+        "description": "前药物百科 前wiki主 沐雨@drug_artist3（已逝世）\n前wiki主 凌雪@yng014522566684（已逝世）\nwiki主 玄鸮@Manglesuki\n欢迎私信我 同时接受老活 免费药物咨询",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 15,
+                "username": "drug_artist3"
+              },
+              {
+                "end": 59,
+                "start": 43,
+                "username": "yng014522566684"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "Manglesuki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/05EG4MjwrN"
+              }
+            ]
+          }
+        },
+        "id": "1962425480612851712",
+        "is_identity_verified": false,
+        "location": "每个oder的心里",
+        "most_recent_tweet_id": "2129181253924802992",
+        "name": "药物百科Mediwiki",
+        "pinned_tweet_id": "2100444023710441918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962425480612851712/1796452564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129144091892162561/2bw2GXLk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5886,
+          "following_count": 59,
+          "like_count": 1001,
+          "listed_count": 9,
+          "media_count": 92,
+          "tweet_count": 694
+        },
+        "url": "https://t.co/05EG4MjwrN",
+        "username": "yaowubaike",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T15:24:35.000Z",
+        "description": "湘西赴尸术第十五代传人，唢呐二级，专业追魂曲演奏师，纸钱批发一手货源，专业哭丧团队，坟头草专人代清理，寿衣定制，骨灰盒专卖，白事殡葬一条龙服务\n乱的真身@raskol77777",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 76,
+                "username": "raskol77777"
+              }
+            ]
+          }
+        },
+        "id": "1971234326785425417",
+        "is_identity_verified": false,
+        "location": "🪦",
+        "most_recent_tweet_id": "2129180185203470800",
+        "name": "乱2.0",
+        "pinned_tweet_id": "2124916946630283572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971234326785425417/1759535646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118126345712701440/4RonEp2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 127,
+          "like_count": 1966,
+          "listed_count": 1,
+          "media_count": 77,
+          "tweet_count": 765
+        },
+        "url": "",
+        "username": "manbuzaisenlin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-04T21:37:05.000Z",
+        "description": "INTP/J ｜反者道之動 ｜BioHacker ｜朝聞道｜波粒二象性｜ Nootropics｜严重ADHD｜中二病\n\n订单/购物相关 @lplpkkp\n無極® Manager\n\n上师：@hubermanlab",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 68,
+                "username": "lplpkkp"
+              },
+              {
+                "end": 105,
+                "start": 93,
+                "username": "hubermanlab"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wujichem",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wujichem",
+                "start": 0,
+                "url": "https://t.co/7eJAqlg7IH"
+              }
+            ]
+          }
+        },
+        "id": "1124790071314587648",
+        "is_identity_verified": false,
+        "location": "长期主义产品only",
+        "most_recent_tweet_id": "2129180791393690107",
+        "name": "☯️🧬無極® 生物科技",
+        "pinned_tweet_id": "2127048423149113755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1124790071314587648/1796114300",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111374897347964928/DPEudIWm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1741,
+          "following_count": 133,
+          "like_count": 3934,
+          "listed_count": 2,
+          "media_count": 122,
+          "tweet_count": 2147
+        },
+        "url": "https://t.co/7eJAqlg7IH",
+        "username": "LanwujiDrink",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

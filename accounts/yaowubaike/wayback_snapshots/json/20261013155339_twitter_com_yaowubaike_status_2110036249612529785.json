@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962425480612851712",
+    "conversation_id": "2109440247394132377",
+    "created_at": "2026-10-13T15:53:39.000Z",
+    "display_text_range": [
+      15,
+      166
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T16:53:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110036249612529785"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2105850385646968832",
+          "start": 0,
+          "username": "yelanzi666992"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "c00e5392b3fa46fb"
+    },
+    "id": "2110036249612529785",
+    "in_reply_to_user_id": "2105850385646968832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109440247394132377",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yelanzi666992 沐雨代表永夜安港与名人堂梦工厂公开站队瓦楞斯 瓦楞斯真的很无辜 zen结晶化的app是对的 我承认 还有瓦的论坛 我能公子大人加上叶老板希望物质公开化 原革阵营低价拼团 这都是为了圈子做的事情 即使他们讨厌我 药商们从来没有强迫任何人买药洗脑oder们 我们联合 瓦楞斯做的很好 我们都希望圈子越来越好"
+  },
+  "includes": {
+    "places": [
+      {
+        "country": "Republic of Korea",
+        "country_code": "KR",
+        "full_name": "Republic of Korea",
+        "geo": {
+          "bbox": [
+            124.609017344135,
+            33.1130838713252,
+            130.940414999865,
+            38.6163989997748
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "c00e5392b3fa46fb",
+        "name": "Republic of Korea",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962425480612851712",
+        "conversation_id": "2109440247394132377",
+        "created_at": "2026-10-13T15:53:39.000Z",
+        "display_text_range": [
+          15,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:53:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110036249612529785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2105850385646968832",
+              "start": 0,
+              "username": "yelanzi666992"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c00e5392b3fa46fb"
+        },
+        "id": "2110036249612529785",
+        "in_reply_to_user_id": "2105850385646968832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109440247394132377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yelanzi666992 沐雨代表永夜安港与名人堂梦工厂公开站队瓦楞斯 瓦楞斯真的很无辜 zen结晶化的app是对的 我承认 还有瓦的论坛 我能公子大人加上叶老板希望物质公开化 原革阵营低价拼团 这都是为了圈子做的事情 即使他们讨厌我 药商们从来没有强迫任何人买药洗脑oder们 我们联合 瓦楞斯做的很好 我们都希望圈子越来越好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105850385646968832",
+        "conversation_id": "2109440247394132377",
+        "created_at": "2026-10-12T00:25:21.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T01:25:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109440247394132377"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109440247394132377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 10147,
+          "like_count": 123,
+          "quote_count": 7,
+          "reply_count": 8,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "很多药商就是害人\n就别给自己打上什么为大家了幌子了\n纯属婊子又当又立\n你他妈赚的盆满钵满\n多少还没成年的孩子被你们邪教一样洗脑\n成为追随者我猜你他妈也很爽吧\n让还没有发育好的身体得到不可逆损伤\n被戒断反应折磨的病情加重\n人面兽心 和她妈的传销邪教有啥区别\n我把话放这 你们这些人不得好死的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-01T08:02:36.000Z",
+        "description": "前身：药物百科 我党核心纲领为进步OD主义\n前wiki主：沐雨 玄鸮 凌雪 \n现党领袖：沐雨\n同时收集各类强制机构（如戒网瘾学校等）信息\n欢迎私信我 同时接受老活 免费药物咨询",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/05EG4Mk4hl"
+              }
+            ]
+          }
+        },
+        "id": "1962425480612851712",
+        "is_identity_verified": false,
+        "location": "每个oder的心里",
+        "most_recent_tweet_id": "2110036249612529785",
+        "name": "进步主义OD党",
+        "pinned_tweet_id": "2100444023710441918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962425480612851712/1791048135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104594646190235648/rr0O1dML_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5914,
+          "following_count": 79,
+          "like_count": 1004,
+          "listed_count": 9,
+          "media_count": 96,
+          "tweet_count": 692
+        },
+        "url": "https://t.co/05EG4Mk4hl",
+        "username": "yaowubaike",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T02:45:32.000Z",
+        "description": "烨篮子2.0\n大号@jy666992 永久封禁\n莫愁前路无知己 天下谁人不识君\n无共产主义安那其主义\nintp/温良阴狠老摩羯\n精神为上/爱与和平为上\nfacebook账号：yelena nell\ninstagram账号：yelenaskk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 9,
+                "username": "jy666992"
+              }
+            ]
+          }
+        },
+        "id": "2105850385646968832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109962570111361437",
+        "name": "烨篮子（2世寻回中",
+        "pinned_tweet_id": "2108977020327923808",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105850385646968832/1791670297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108138403397357568/FEkh0mVN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 375,
+          "following_count": 450,
+          "like_count": 839,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 521
+        },
+        "url": "",
+        "username": "yelanzi666992",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
